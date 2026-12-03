@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.env
+# Keep real exports out of the repo; only synthetic samples are committed.
+data/*
+!data/sample_*.csv
